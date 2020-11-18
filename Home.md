@@ -1,0 +1,17 @@
+Welcome to the WoCCode wiki!
+
+# Program Description
+
+Women of Color (WoC) – particularly Black, indigenous, and Latinx minorities – are the most underrepresented demographic from high paying industries, including software engineering. Yet WoC are flush with the talent, creativity, and social insight to solve complex problems and lead in the software industry. This program seeks to unite WoC and other members of minoritized groups, to battle feelings of isolation and marginalization that are prevalent in educational institutions and industry settings. Using a dedicated Slack space and cohorts of 4-5 people, we will create a peer mentoring network for WoC and members of other minoritized groups to engage, receive feedback, and troubleshoot issues around their participation in open source software communities.
+
+Participants will be placed in cohorts of 4-5 people and encouraged to meet on a 1-2 week basis. We will also host monthly 1 hour webinars, featuring peer lead instructional tutorials and talks by professionals from academia and the software industry. Our first kick-off webinar will be in January 2021.
+
+WoCCode is an Astropy sponsored IDE (Inclusion, Diversity, and Empowerment) project, which receives funding support from the Moore Foundation. Questions about the program can be directed to WoC.Code@gmail.com 
+
+# Mentor Profiles
+
+## Lia Corrales
+
+Dr. Lia Corrales is an Assistant Professor in Astronomy at University of Michigan. She works on various problems in high resolution X-ray spectroscopy and advanced observational techniques that extend the limits of modern day observatories. Her primary research focus is on the astromineralogy of interstellar dust, which yields insight on the chemical evolution of the Universe and the origin of life. Her expertise in the Chandra X-ray Observatory has led her to study the low-luminosity accretion flow of Sgr A*, the supermassive black hole at the center of the Milky Way. Her research group has now expanded to study high energy transmission spectroscopy of exoplanet atmospheres and the role of high energy irradiation planetary evolution.
+
+Dr. Corrales works to develop inclusive research environments in a variety of forms. She has been the co-chair for American Astronomical Society (AAS) Committee on the Status of Minorities in Astronomy (CSMA), has organized workshops for the Women in Astronomy IV conference (June 2017), is the Astropy Tutorial Content Lead for the Astropy Collaboration, and the program lead for WoCCode.
