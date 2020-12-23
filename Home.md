@@ -15,3 +15,9 @@ WoCCode is an Astropy sponsored IDE (Inclusion, Diversity, and Empowerment) proj
 Dr. Lia Corrales is an Assistant Professor in Astronomy at University of Michigan. She works on various problems in high resolution X-ray spectroscopy and advanced observational techniques that extend the limits of modern day observatories. Her primary research focus is on the astromineralogy of interstellar dust, which yields insight on the chemical evolution of the Universe and the origin of life. Her expertise in the Chandra X-ray Observatory has led her to study the low-luminosity accretion flow of Sgr A*, the supermassive black hole at the center of the Milky Way. Her research group has now expanded to study high energy transmission spectroscopy of exoplanet atmospheres and the role of high energy irradiation planetary evolution.
 
 Dr. Corrales works to develop inclusive research environments in a variety of forms. She has been the co-chair for American Astronomical Society (AAS) Committee on the Status of Minorities in Astronomy (CSMA), has organized workshops for the Women in Astronomy IV conference (June 2017), is the Astropy Tutorial Content Lead for the Astropy Collaboration, and the program lead for WoCCode.
+
+[## Mariana Meireles](https://github.com/marimeireles/)
+
+Mariana is a software engineer who deeply cares about the impacts that technology has in the world and tries her best to be the change she wants to see by contributing to open source projects that stand upon libre and diverse standards.
+
+She's currently working at QuantStack developing tools for the NumFOCUS ecosystem, focusing on Jupyter products. Prior to QuantStack she worked as a developer on the PySide team at the Qt Company and as a web performance developer at Mozilla in the WebCompat team.
