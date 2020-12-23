@@ -16,7 +16,7 @@ Dr. Lia Corrales is an Assistant Professor in Astronomy at University of Michiga
 
 Dr. Corrales works to develop inclusive research environments in a variety of forms. She has been the co-chair for American Astronomical Society (AAS) Committee on the Status of Minorities in Astronomy (CSMA), has organized workshops for the Women in Astronomy IV conference (June 2017), is the Astropy Tutorial Content Lead for the Astropy Collaboration, and the program lead for WoCCode.
 
-##[Mariana Meireles](https://github.com/marimeireles/)
+## [Mariana Meireles](https://github.com/marimeireles/)
 
 Mariana is a software engineer who deeply cares about the impacts that technology has in the world and tries her best to be the change she wants to see by contributing to open source projects that stand upon libre and diverse standards.
 
