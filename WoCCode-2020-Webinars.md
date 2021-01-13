@@ -2,9 +2,23 @@ This page hosts the schedule for the WoCCode 2020 webinars
 
 # January 2020: Kick-off webinar!
 
-Poll for webinar time:
+## Poll results for webinar times:
 
-Scheduled date and time: 
+* Weds Jan 20, 7 am EST (12:00 GMT)
+
+Cohort 1: x
+Cohort 2: 
+Cohort 3: 
+Cohort 4: 
+Cohort 5: x
+
+* Mon Jan 25, 5 pm EST (22:00 GMT)
+
+Cohort 1: xx
+Cohort 2: x
+Cohort 3: xx
+
+## Scheduled date and time: 
 
 ## Agenda
 
