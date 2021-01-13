@@ -14,9 +14,9 @@ Cohort 5: x
 
 * Mon Jan 25, 5 pm EST (22:00 GMT)
 
-Cohort 1: xx
+Cohort 1: xxx
 Cohort 2: x
-Cohort 3: xx
+Cohort 3: xxx
 
 ## Scheduled date and time: 
 
