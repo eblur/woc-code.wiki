@@ -21,3 +21,9 @@ Dr. Corrales works to develop inclusive research environments in a variety of fo
 Mariana is a software engineer who deeply cares about the impacts that technology has in the world and tries her best to be the change she wants to see by contributing to open source projects that stand upon libre and diverse standards.
 
 She's currently working at QuantStack developing tools for the NumFOCUS ecosystem, focusing on Jupyter products. Prior to QuantStack she worked as a developer on the PySide team at the Qt Company and as a web performance developer at Mozilla in the WebCompat team.
+
+## [James Chibueze](https://github.com/jchibueze)
+
+James Chibueze is a radio astronomer with strong interest and skills in radio interferometry. His research is focus on high-resolution studies of massive star formation within the Milky Way. He has spent years working on science commissioning of various telescopes like ALMA, African VLBI Network (Ghana 32-m telescope) and the MeerKAT.
+
+James develops packages for verifying the performance of the different capabilities of radio instrument and for modeling the data obtained from radio telescopes. He is also very interest in growing the human capacity in astronomy and computing in Africa. 
