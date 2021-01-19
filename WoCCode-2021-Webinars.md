@@ -2,27 +2,15 @@ This page hosts the schedule for the WoCCode 2020 webinars
 
 # January 2021: Kick-off webinar!
 
-## Poll results for webinar times:
-
-* Weds Jan 20, 7 am EST (12:00 GMT)
-
-Cohort 1: x
-Cohort 2: 
-Cohort 3: 
-Cohort 4: 
-Cohort 5: x
-
-* Mon Jan 25, 5 pm EST (22:00 GMT)
-
-Cohort 1: xxx
-Cohort 2: x
-Cohort 3: xxx
-
 ## Scheduled date and time: 
+
+* Weds Jan 20, 7 am EST (12:00 GMT) - Cohorts 4-5 and people who cannot do Monday
+
+* Mon Jan 25, 5 pm EST (22:00 GMT) - Cohort 1-3 and people who could not do Wednesday
 
 ## Agenda
 
-1. Why I created WoCCode (20 minutes) - L. Corrales
+1. Introduction to WoCCode and why I created it (20 minutes) - L. Corrales
 2. Breakout groups with icebreaker questions (20 minutes)
 3. Group share, comprehensive introductions (20 minutes)
 
