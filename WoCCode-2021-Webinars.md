@@ -26,6 +26,8 @@ This page hosts the schedule for the WoCCode 2020 webinars
 
 Guest Speaker: Camille Avestruz (University of Michigan, Physics)
 
+Tuesday June 3, 12:00 pm EST
+
 # July 2021
 
 # August 2021
