@@ -12,7 +12,8 @@ This page hosts the schedule for the WoCCode 2020 webinars
 
 1. Introduction to WoCCode and why I created it (20 minutes) - L. Corrales
 2. Breakout groups with icebreaker questions (20 minutes)
-3. Group share, comprehensive introductions (20 minutes)
+3. Group share, comprehensive introductions (10 minutes)
+4. Live demo: fork, clone, branch, and open a pull request on Github (10 minutes)
 
 # February 2021: First guest webinar speaker
 
