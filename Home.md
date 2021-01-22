@@ -8,6 +8,8 @@ Participants will be placed in cohorts of 4-5 people and encouraged to meet on a
 
 WoCCode is an Astropy sponsored IDE (Inclusion, Diversity, and Empowerment) project, which receives funding support from the Moore Foundation. Questions about the program can be directed to WoC.Code@gmail.com 
 
+Go to the [WoCCode 2021 Webinars](https://github.com/eblur/woc-code/wiki/WoCCode-2021-Webinars) for program scheduling and details
+
 # Mentor Profiles
 
 ## Lia Corrales
