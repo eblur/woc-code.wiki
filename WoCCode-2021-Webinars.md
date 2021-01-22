@@ -17,24 +17,34 @@ This page hosts the schedule for the WoCCode 2020 webinars
 
 # February 2021: First guest webinar speaker
 
+**Guest Speaker:** Michelle Lochner
+
+**Approximate Time:** Feb 23-25, 6 pm South Africa time
+
 # March 2021
 
 # April 2021
+
+**Guest Speaker:** 
 
 # May 2021
 
 # June 2021
 
-Guest Speaker: Camille Avestruz (University of Michigan, Physics)
+**Guest Speaker:** Camille Avestruz (University of Michigan, Physics)
 
-Tuesday June 3, 12:00 pm EST
+**Approximate Time:** Tuesday June 3, 12:00 pm EST
 
 # July 2021
 
 # August 2021
 
+**Guest Speaker:** 
+
 # September 2021
 
 # October 2021
+
+**Guest Speaker:** 
 
 # November 2021
