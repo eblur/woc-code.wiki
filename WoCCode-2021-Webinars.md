@@ -19,15 +19,29 @@ This page hosts the schedule for the WoCCode 2020 webinars
 
 **Guest Speaker:** Michelle Lochner
 
-**Approximate Time:** Feb 23-25, 6 pm South Africa time
+**Time:** Feb 23, 6 pm South Africa time
 
 # March 2021
+
+**Speakers:** 
+
+Mariana Meireles (Mentor self-intro + intro to algorithm questions)
+
++1 TBD speaker
+
+**Time TBD**
 
 # April 2021
 
 **Guest Speaker:** 
 
 # May 2021
+
+James Chibueze (Mentor self-intro + intro to ins/outs of MeerKAT data)
+
++1 TBD
+
+**Time TBD**
 
 # June 2021
 
