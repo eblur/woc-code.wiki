@@ -23,7 +23,7 @@ This page hosts the schedule for the WoCCode 2020 webinars
 
 # March 2021
 
-**Speakers:** 
+**Speaker:** 
 
 Mariana Meireles (Mentor self-intro + intro to algorithm questions)
 
@@ -33,7 +33,9 @@ Monday March 22 at 16:00 UTC
 
 # April 2021
 
-**Guest Speaker:** 
+**Guest Speaker:** Karen Shea
+
+Dates TBD, likely week of April 19
 
 # May 2021
 
