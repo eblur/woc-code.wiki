@@ -29,8 +29,6 @@ Mariana Meireles (Mentor self-intro + intro to algorithm questions)
 
 [Slides](https://docs.google.com/presentation/d/1lVedu2z6HNLTXos6RZy80em4yWweimtBZ5HE7UWYBgg/edit?usp=sharing), [Resources](https://github.com/marimeireles/talks/tree/master/woc/pyside)
 
-+1 TBD speaker
-
 **Time TBD**
 
 # April 2021
@@ -40,8 +38,6 @@ Mariana Meireles (Mentor self-intro + intro to algorithm questions)
 # May 2021
 
 James Chibueze (Mentor self-intro + intro to ins/outs of MeerKAT data)
-
-+1 TBD
 
 **Time TBD**
 
