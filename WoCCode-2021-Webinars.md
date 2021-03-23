@@ -26,6 +26,7 @@ This page hosts the schedule for the WoCCode 2020 webinars
 **Speakers:** 
 
 Mariana Meireles (Mentor self-intro + intro to algorithm questions)
+[Slides](https://docs.google.com/presentation/d/1lVedu2z6HNLTXos6RZy80em4yWweimtBZ5HE7UWYBgg/edit?usp=sharing), [Resources](https://github.com/marimeireles/talks/tree/master/woc/pyside)
 
 +1 TBD speaker
 
