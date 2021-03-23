@@ -29,7 +29,7 @@ Mariana Meireles (Mentor self-intro + intro to algorithm questions)
 
 [Slides](https://docs.google.com/presentation/d/1lVedu2z6HNLTXos6RZy80em4yWweimtBZ5HE7UWYBgg/edit?usp=sharing), [Resources](https://github.com/marimeireles/talks/tree/master/woc/pyside)
 
-**Time TBD**
+Monday March 22 at 16:00 UTC
 
 # April 2021
 
