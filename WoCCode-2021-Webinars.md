@@ -55,7 +55,9 @@ James Chibueze (Mentor self-intro + intro to ins/outs of MeerKAT data)
 
 # August 2021
 
-**Guest Speaker:** 
+**Guest Speaker:** Rodolfo Montez, Jr.
+
+**Approximate Time:** August 23 or 27, 16:00 UTC
 
 # September 2021
 
