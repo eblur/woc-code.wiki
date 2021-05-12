@@ -29,19 +29,21 @@ Mariana Meireles (Mentor self-intro + intro to algorithm questions)
 
 [Slides](https://docs.google.com/presentation/d/1lVedu2z6HNLTXos6RZy80em4yWweimtBZ5HE7UWYBgg/edit?usp=sharing), [Resources](https://github.com/marimeireles/talks/tree/master/woc/pyside)
 
-Monday March 22 at 16:00 UTC
+**Time:** Monday March 22 at 16:00 UTC
 
 # April 2021
 
 **Guest Speaker:** Karen Shea
 
-Dates TBD, likely week of April 19
+**Time:** Friday, April 23, 16:00 UTC
+
+Introduction to Karen's path into coding and her experience contributing to the open source codebase for Inkscape
 
 # May 2021
 
 James Chibueze (Mentor self-intro + intro to ins/outs of MeerKAT data)
 
-**Time TBD**
+**Time:** Friday May 21 at 16:00 UTC
 
 # June 2021
 
