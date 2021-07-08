@@ -53,6 +53,12 @@ James Chibueze (Mentor self-intro + intro to ins/outs of MeerKAT data)
 
 # July 2021
 
+Code sharing webinar!
+
+**Lia**: How I use object-oriented programming techniques in Python for common, every day tasks
+
+** One more speaker TBD **
+
 # August 2021
 
 **Guest Speaker:** Rodolfo Montez, Jr.
@@ -60,6 +66,8 @@ James Chibueze (Mentor self-intro + intro to ins/outs of MeerKAT data)
 **Approximate Time:** August 23 or 27, 16:00 UTC
 
 # September 2021
+
+**Natalie**: Scraping websites with Python and Terminal tricks with `comm`
 
 # October 2021
 
