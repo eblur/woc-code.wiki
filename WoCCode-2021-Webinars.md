@@ -67,7 +67,11 @@ Code sharing webinar!
 
 # September 2021
 
+Code-sharing webinar
+
 **Natalie**: Scraping websites with Python and Terminal tricks with `comm`
+
+** One more speaker TBD **
 
 # October 2021
 
