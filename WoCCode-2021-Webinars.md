@@ -69,7 +69,7 @@ Code sharing webinar!
 
 Code-sharing webinar
 
-**Natalie**: Scraping websites with Python and Terminal tricks with `comm`
+**Natalia**: Scraping websites with Python and Terminal tricks with `comm`
 
 ** One more speaker TBD **
 
