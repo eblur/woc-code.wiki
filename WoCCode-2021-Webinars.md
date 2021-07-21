@@ -55,19 +55,17 @@ James Chibueze (Mentor self-intro + intro to ins/outs of MeerKAT data)
 
 Code sharing webinar!
 
-**Lia**: How I use object-oriented programming for everyday research tasks
+**Lia Corrales**: How I use object-oriented programming for everyday research tasks
 
 [Link to slides](https://docs.google.com/presentation/d/1jFlXpitk_0-dS5VyqH9qkaGXTQomYSZ7QM0w5rLyz8U/edit?usp=sharing)
 
 [Link to Jupyter Notebook template](https://drive.google.com/file/d/1qzFqlOxUrot-IXTbWX5my-FK82RZ02tB/view?usp=sharing)
 
-**Crisel Suarez** Making a movie of the Sun!
+**Crisel Suarez**: Making a movie of the Sun!
 
 [Link to Crisel's github repo for presentations](https://github.com/criselsuarez/Solar_Heliophysics_Python_Meetup)
 
 [Link to Collab presentation](https://colab.research.google.com/github/criselsuarez/Solar_Heliophysics_Python_Meetup/blob/main/WoC_Sunpy.ipynb)
-
-** One more speaker TBD **
 
 # August 2021
 
