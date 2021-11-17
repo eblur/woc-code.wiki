@@ -79,10 +79,10 @@ Code-sharing webinar
 
 **Natalia**: Scraping websites with Python and Terminal tricks with `comm`
 
-** One more speaker TBD **
-
 # October 2021
 
-**Guest Speaker:** 
+**Guest Speaker:** Anel Guel (Mallowfield)
 
 # November 2021
+
+WoCCode Town Hall and code share
