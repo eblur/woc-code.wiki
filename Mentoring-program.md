@@ -27,6 +27,6 @@ To join the mentoring program as a mentor, please contact Lia Corrales at [lia.a
 
 **Pair-up with another mentor**: what's your preference regarding having another mentor doing office hours at the same time that you are?
 
-Your information will be added in the [Office hours]() page and we will be in contact to find the best suitable time for you to offer them.
+Your information will be added in the [Office hours](https://github.com/eblur/woc-code/wiki/Office-hours) page and we will be in contact to find the best suitable time for you to offer them.
 
 We really appreciate your interest in joining us build a stronger and more diverse scientific community!
