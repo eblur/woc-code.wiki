@@ -20,9 +20,9 @@ Dr. Corrales works to develop inclusive research environments in a variety of fo
 
 ## [Mariana Meireles](https://github.com/marimeireles/)
 
-Mariana is a software engineer who deeply cares about the impacts that technology has in the world and tries her best to be the change she wants to see by contributing to open source projects that stand upon libre and diverse standards.
+Mariana has a career driven by meaning and finds a lot of significance and love in libre software and the internet. The concept of liberating knowledge and nurturing cultural and scientific development deeply resonates with many of her personal goals and working towards making the digital world more accessible and comfortable for all is a very fulfilling mission to her.
 
-She's currently working at QuantStack developing tools for the NumFOCUS ecosystem, focusing on Jupyter products. Prior to QuantStack she worked as a developer on the PySide team at the Qt Company and as a web performance developer at Mozilla in the WebCompat team.
+She currently works as a software engineer in the NumFOCUS ecossystem. She's a Jupyter distinguished contributor and a member of the Ipywidgets council.
 
 ## [James Chibueze](https://github.com/jchibueze)
 
