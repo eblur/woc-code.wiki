@@ -12,9 +12,13 @@ Office hours can happen with either one or more mentors at the same time. If mor
 To join the mentoring program as a mentor, please contact [Lia Corrales](lia.astro@gmail.com) with the following information:
 
 **About you**: a general description of who you are and what's your work and/or academical experience
+
 **Mentoring topics**: a few tags about what are your expertise areas, e.g. "python", "radio interferometry", "career advice", etc.
+
 **Location**: your current location
+
 **Availability**: this program requires you to be available for one hour. The cadence can be decided by you, either weekly, or every two weeks, or once a month, or even more sparse, we just need to know with antecedence so we can schedule it in our internal calendar. Please don't forget to add your timezone. Most of our mentees are currently located either in the US or Nigeria
+
 **Contact Details**: 
   - name
   - email
