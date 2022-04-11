@@ -20,6 +20,7 @@ To join the mentoring program as a mentor, please contact [Lia Corrales](lia.ast
   - email
   - social media
   - can we disclosure your contact information in the wiki page?
+
 **Pair-up with another mentor**: what's your preference regarding having another mentor doing office hours at the same time that you are?
 
 Your information will be added in the [Office hours]() page and we will be in contact to find the best suitable time for you to offer them.
