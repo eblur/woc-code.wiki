@@ -8,6 +8,20 @@ We host monthly 1 hour webinars, featuring code-sharing and talks by professiona
 
 WoCCode is an Astropy sponsored IDE (Inclusion, Diversity, and Empowerment) project, which receives funding support from the Moore Foundation. Questions about the program can be directed to WoC.Code@gmail.com 
 
+## Additional Resources
+
+### One-on-one mentoring and "office hours"
+
+Interested in mentoring coders? You can advertise your availability to provide one-on-one mentorship during a set "office hour." Instructions for setting this up are available on the [Mentoring Program](https://github.com/eblur/woc-code/wiki/Mentoring-program) page. Your available office hours will then be posted on the [Office Hours](https://github.com/eblur/woc-code/wiki/Office-hours) page.
+
+### Hack Projects
+
+WoCCode participants can sign up to work together on a specific project during WoCCode 2022. Anyone in WoCCode may propose a project, just edit the wiki! Go to the [Hack Project](https://github.com/eblur/woc-code/wiki/hack-projects) page to advertise your project, view current projects, and sign up for projects.
+
+### Special Topic Workshops
+
+Mentors will conduct instructional workshops on special topics on an as-needed and as-available basis.
+
 # Mentor Profiles
 
 WoCCode mentors help structure the program and provide instructional events and guidance.
