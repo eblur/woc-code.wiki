@@ -9,7 +9,7 @@ Office hours can happen with either one or more mentors at the same time. If mor
 
 ### Applying as a mentor
 
-To join the mentoring program as a mentor, please contact Lia Corrales at [lia.astro@gmail.com](lia.astro@gmail.com) with the following information:
+To join the mentoring program as a mentor, please contact WoCCode at [woc.code@gmail.com](woc.code@gmail.com) with the following information:
 
 **About you**: a general description of who you are and what's your work and/or academical experience
 
