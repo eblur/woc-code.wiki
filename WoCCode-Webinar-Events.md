@@ -1,27 +1,59 @@
-This page hosts the schedule for the WoCCode 2020 webinars
+This page hosts the schedule for the WoCCode webinars
 
-# January 2021: Kick-off webinar!
+# WoCCode 2.0 (2022)
 
-## Scheduled date and time: 
+## April 2022
+
+April 20, 16:00 UTC (12:00 EDT)
+
+Guest Webinar: **Kelle Cruz** (Associate Professor, Hunter College CUNY and AMNH)
+
+**Registration Required:** 
+
+## March 2022
+
+Internal Webinar: **WoCCode 2.0 kick-off and code-sharing**
+
+Code shared:
+* Using Jupyter Notebook widgets to examine MAXI light curve data: https://github.com/eblur/maxi-lcs
+* Mariana shared that I could possibly use Voila to turn my notebook into a static page to turn it into a website:
+https://github.com/voila-dashboards/voila
+
+## February 2022
+
+Guest Speaker: **Jessa Challa** (CEO, Mallowfields)
+
+**Registration required:** [Click here for event page](https://midas.umich.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3D157649414)
+
+Jessa created a website to highlight minority owned businesses in her local area (Grand Rapids, MI):
+* https://jessachalla.com/bipoc/ — her website and map
+* https://vuejs.org/ — powering the website
+* https://www.arcgis.com/index.html — powering the map
+
+# WoCCode 2021
+
+## January 2021: Kick-off webinar!
+
+### Scheduled date and time: 
 
 * Weds Jan 20, 7 am EST (12:00 GMT) - Cohorts 4-5 and people who cannot do Monday
 
 * Mon Jan 25, 5 pm EST (22:00 GMT) - Cohort 1-3 and people who could not do Wednesday
 
-## Agenda
+### Agenda
 
 1. Introduction to WoCCode and why I created it (20 minutes) - L. Corrales
 2. Breakout groups with icebreaker questions (20 minutes)
 3. Group share, comprehensive introductions (10 minutes)
 4. Live demo: fork, clone, branch, and open a pull request on Github (10 minutes)
 
-# February 2021: First guest webinar speaker
+## February 2021: First guest webinar speaker
 
 **Guest Speaker:** Michelle Lochner
 
 **Time:** Feb 23, 6 pm South Africa time
 
-# March 2021
+## March 2021
 
 **Speaker:** 
 
@@ -31,7 +63,7 @@ Mariana Meireles (Mentor self-intro + intro to algorithm questions)
 
 **Time:** Monday March 22 at 16:00 UTC
 
-# April 2021
+## April 2021
 
 **Guest Speaker:** Karen Shea
 
@@ -39,19 +71,19 @@ Mariana Meireles (Mentor self-intro + intro to algorithm questions)
 
 Introduction to Karen's path into coding and her experience contributing to the open source codebase for Inkscape
 
-# May 2021
+## May 2021
 
 James Chibueze (Mentor self-intro + intro to ins/outs of MeerKAT data)
 
 **Time:** Friday May 21 at 16:00 UTC
 
-# June 2021
+## June 2021
 
 **Guest Speaker:** Camille Avestruz (University of Michigan, Physics)
 
 **Approximate Time:** Tuesday June 3, 12:00 pm EST
 
-# July 2021
+## July 2021
 
 Code sharing webinar!
 
@@ -67,22 +99,22 @@ Code sharing webinar!
 
 [Link to Collab presentation](https://colab.research.google.com/github/criselsuarez/Solar_Heliophysics_Python_Meetup/blob/main/WoC_Sunpy.ipynb)
 
-# August 2021
+## August 2021
 
 **Guest Speaker:** Rodolfo Montez, Jr.
 
 **Approximate Time:** August 23 or 27, 16:00 UTC
 
-# September 2021
+## September 2021
 
 Code-sharing webinar
 
 **Natalia**: Scraping websites with Python and Terminal tricks with `comm`
 
-# October 2021
+## October 2021
 
 **Guest Speaker:** Anel Guel (Mallowfield)
 
-# November 2021
+## November 2021
 
 WoCCode Town Hall and code share
