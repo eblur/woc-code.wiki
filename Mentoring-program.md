@@ -17,7 +17,7 @@ To join the mentoring program as a mentor, please contact WoCCode at [woc.code@g
 
 **Location**: your current location
 
-**Availability**: this program requires you to be available for one hour. The cadence can be decided by you, either weekly, or every two weeks, or once a month, or even more sparse, we just need to know with antecedence so we can schedule it in our internal calendar. Please don't forget to add your timezone. Most of our mentees are currently located either in the US or Nigeria
+**Availability**: this program requires you to be available for one hour. The cadence can be decided by you, either weekly, or every two weeks, or once a month, or even more sparse, we just need to know with antecedence so we can schedule it in our internal calendar. Please don't forget to add your timezone. Most of our mentees are currently located either in the Americas or Africa.
 
 **Contact Details**: 
   - name
