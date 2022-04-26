@@ -6,7 +6,7 @@ Women of Color (WoC) – particularly Black, indigenous, and Latine women – ar
 
 We host monthly 1 hour webinars, featuring code-sharing and talks by professionals from academia and the software industry. Go to the [WoCCode Webinar Events](https://github.com/eblur/woc-code/wiki/WoCCode-Webinar-Events) page for program scheduling and details.
 
-WoCCode is an Astropy sponsored IDE (Inclusion, Diversity, and Empowerment) project, which receives funding support from the Moore Foundation. Questions about the program can be directed to WoC.Code@gmail.com 
+WoCCode is an Astropy sponsored IDE (Inclusion, Diversity, and Empowerment) project, which receives funding support from the Moore Foundation. Questions about the program can be directed to WoCCode at gmail.com 
 
 ## Additional Resources
 
