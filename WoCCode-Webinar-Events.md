@@ -2,13 +2,33 @@ This page hosts the schedule for the WoCCode webinars
 
 # WoCCode 2.0 (2022)
 
+## July 2022
+
+July 26, 15:00 UTC
+
+**Internal webinar** (WoCCode participants only)
+
+## June 2022
+
+June 15, 16:00 UTC
+
+**Guest Speaker:** [Danni Youziel](https://theodi.org/article/facing-decisions/)
+
+**Registration Required:** Site TBD
+
+## May 2022
+
+May 24, 15:00 UTC
+
+**Internal Webinar:** WoCCode Hack Project Kick-off
+
 ## April 2022
 
 April 20, 16:00 UTC (12:00 EDT)
 
 Guest Webinar: **Kelle Cruz** (Associate Professor, Hunter College CUNY and AMNH)
 
-**Registration Required:** 
+**Registration Required** 
 
 ## March 2022
 
