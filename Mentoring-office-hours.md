@@ -14,3 +14,18 @@ I'm a good match for people wanting to pursue a career in open source :) Also fo
   - personal website: [psychonautgirl.space](https://psychonautgirl.space/)
 
 **Availability:** 10:00 - 17:00PDT Mo-Fri
+
+
+### Lia Corrales
+
+I'm an Assistant Professor of Astronomy at the University of Michigan. I love programming in Python and try to think about intuitive ways to engage with scientific coding, modular programming, and programming for a good user experience. I am a coordinator for the Learn Astropy Team and work on my own open source modeling projects such as [newdust](github.com/eblur/newdust) and [pyxsis](github.com/eblur/pyxsis).
+
+**Mentoring topics:** I'm happy to chat about scientific computing technique and navigating academia.
+
+**Location:** Detroit, MI (Eastern US time zone)
+
+**Contact details:**
+  - [Research Website](https://sites.lsa.umich.edu/liacorrales/)
+  - Twitter: @eblur27 (mostly cats, social justice, and some astronomy)
+
+**Availability:** Monday and Wednesday late afternoons via [Calendly](https://calendly.com/liac-um/woccode-chat)
