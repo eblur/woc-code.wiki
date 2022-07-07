@@ -2,11 +2,21 @@ This page hosts the schedule for the WoCCode webinars
 
 # WoCCode 2.0 (2022)
 
+## August 2022
+
+Tuesday, August 23, 16:00 UTC (13:00 EDT)
+
+**Guest Speaker:** [Laura G. Funderburk](http://lfunderburk.github.io/)
+
+**Registration Required:** Registration Link TBD
+
 ## July 2022
 
-July 26, 15:00 UTC
+Wednesday, July 13, 16:00 UTC (13:00 EDT)
 
-**Internal webinar** (WoCCode participants only)
+**Guest Speaker:** [Danni Youziel](https://theodi.org/article/facing-decisions/)
+
+**Registration Required:** [Click here for event page](https://midas.umich.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3D159950586)
 
 ## June 2022
 
@@ -14,7 +24,7 @@ June 15, 16:00 UTC
 
 **Guest Speaker:** [Danni Youziel](https://theodi.org/article/facing-decisions/)
 
-**Registration Required:** Site TBD
+CANCELLED due to illness. Webinar moved to July.
 
 ## May 2022
 
@@ -28,7 +38,7 @@ April 20, 16:00 UTC (12:00 EDT)
 
 Guest Webinar: **Kelle Cruz** (Associate Professor, Hunter College CUNY and AMNH)
 
-**Registration Required** 
+**Registration Required:** [Click here for event page](https://midas.umich.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3D159360660) 
 
 ## March 2022
 
