@@ -6,7 +6,7 @@ This page hosts the schedule for the WoCCode webinars
 
 Saturday, August 17, 13:00 - 17:00 UTC (9:00 EDT)
 
-**WoCCode Special Workshop: How to build a static website on Github Pages
+**WoCCode Special Workshop: How to build a static website on Github Pages**
 
 **Hosted by** WoCCode mentor Mariana Meireles
 
