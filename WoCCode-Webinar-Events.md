@@ -2,13 +2,24 @@ This page hosts the schedule for the WoCCode webinars
 
 # WoCCode 2.0 (2022)
 
+## August 2022 SPECIAL WORKSHOP
+
+Saturday, August 17, 13:00 - 17:00 UTC (9:00 EDT)
+
+**WoCCode Special Workshop: How to build a static website on Github Pages
+
+**Hosted by** WoCCode mentor Mariana Meireles
+
+**Registration Required:** Registration page TBD
+
+
 ## August 2022
 
 Tuesday, August 23, 16:00 UTC (13:00 EDT)
 
 **Guest Speaker:** [Laura G. Funderburk](http://lfunderburk.github.io/)
 
-**Registration Required:** Registration Link TBD
+**Registration Required:** [Click here for event page and to register.](https://midas.umich.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3D160796333)
 
 ## July 2022
 
