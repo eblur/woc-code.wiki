@@ -18,9 +18,9 @@ I'm an Assistant Professor of Astronomy at the University of Michigan. I love pr
 
 I'm a C++ and Python engineer, but I'm constantly in touch with Typescript and JavaScript code. I do stuff with data analysis on my free time, scrapping, sorting, cleaning, visualizing. I apply it in DL (mostly for art).
 
-I'm mainly developing libraries instead of using them, so I don't know any of their methods by heart, please be patient as I go through the docs with you!
+I'm mainly developing libraries instead of using them, so I don't know any of their methods by heart, please be patient as I go through the docs with you! Follow [this link](https://psychonautgirl.space/mentorship.html) to see more about what topics I can help with.
 
-I can help with:
+Coding activities that I have experience with are:
 1) contributing with open source
 2) algorithms and data structures
 3) writing scripts (python and shell)
@@ -34,5 +34,5 @@ I can help with:
 **Contact details:**
   - personal website: [psychonautgirl.space](https://psychonautgirl.space/)
 
-**Availability:** Schedule on my [google calendar](https://calendar.google.com/calendar/appointments/schedules/AcZssZ1xSl7lMpicbOPy-n6-AHveaLum5tNYAY3nx1DphbiTbcRZz_2KqD-t0ANehsfdsDOretKEcUr4)
+**Availability:** Schedule on my [google calendar](https://calendar.app.google/3fY8FVyijHZguXao8)
 
