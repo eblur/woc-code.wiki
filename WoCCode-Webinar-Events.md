@@ -26,7 +26,7 @@ Saturday, August 17, 13:00 - 17:00 UTC (9:00 EDT)
 
 **Hosted by** WoCCode mentor Mariana Meireles
 
-**Webinar Debrief:** [Click her for the webinar's debrief blog written by Mariana Meireles](https://cyborgdream.github.io/complicated-web/)
+**Webinar's Debrief:** [Click her for the webinar's debrief blog written by Mariana Meireles](https://cyborgdream.github.io/complicated-web/)
 
 **Webinar's Presentation:** [Build your own static website](https://docs.google.com/presentation/d/1hoSefqb4wJy16nCynKQs0cI3iRgjH4-TQ9XItSbcEMU/edit?usp=sharing)
 
