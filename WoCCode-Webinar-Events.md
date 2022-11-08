@@ -2,16 +2,16 @@ This page hosts the schedule for the WoCCode webinars
 
 # WoCCode 2.0 (2022)
 
-## UPCOMING: November/December 2022 Webinar
+## UPCOMING: November/December 2022
 
 Internal Webinar
 
 **Registration Required:** To be discussed (TBD)
 
 
-## October 2022 Webinar
+## October 2022
 
-Wednesday, Ocotber 12, 12:00 - 13:00 EDT
+Wednesday, October 12, 12:00 - 13:00 EDT
 
 **Guest Speaker:** Edafe Onerhime (Data Architecture Governance Lead at JP Morgan Chase)
 
