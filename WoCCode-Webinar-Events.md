@@ -2,6 +2,22 @@ This page hosts the schedule for the WoCCode webinars
 
 # WoCCode 2.0 (2022)
 
+## UPCOMING: November/December 2022 Webinar
+
+Internal Webinar
+
+**Registration Required:** To be discussed (TBD)
+
+
+## October 2022 Webinar
+
+Wednesday, Ocotber 12, 12:00 - 13:00 EDT
+
+**Guest Speaker:** Edafe Onerhime (Data Architecture Governance Lead at JP Morgan Chase)
+
+**Registration Required:** [Click here for event page and to register.](https://midas.umich.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3D162809506)
+
+
 ## August 2022 SPECIAL WORKSHOP
 
 Saturday, August 17, 13:00 - 17:00 UTC (9:00 EDT)
@@ -10,7 +26,9 @@ Saturday, August 17, 13:00 - 17:00 UTC (9:00 EDT)
 
 **Hosted by** WoCCode mentor Mariana Meireles
 
-**Registration Required:** Registration page TBD
+**Webinar Debrief:** [Click her for the webinar's debrief blog written by Mariana Meireles](https://cyborgdream.github.io/complicated-web/)
+
+**Webinar's Presentation:** [Build your own static website](https://docs.google.com/presentation/d/1hoSefqb4wJy16nCynKQs0cI3iRgjH4-TQ9XItSbcEMU/edit?usp=sharing)
 
 
 ## August 2022
