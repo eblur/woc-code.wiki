@@ -6,19 +6,13 @@ This page hosts the schedule for the WoCCode webinars
 
 Friday, January 20, 2023 - 11:00 EST (Open to the public)
 
-**Guest Speaker:** Himadri Chhaya-Shailesh
+**Guest Speaker:** [Himadri Chhaya-Shailesh](https://drive.google.com/file/d/1Jq6QWI-49V8i10t37kioSfmEz7hCXZ9i/view?usp=share_link)
 
 **Registration Required:** [Go to the event page](https://midas.umich.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3D163700551)
 
-# WoCCode 2.0 (2022)
+## WoCCode Town Hall
 
-## UPCOMING: December 2022
-
-Tuesday, December 6, 2022 - 11:30 EST
-
-End of the year Town Hall
-
-**Postponed to January**, please stay tuned!
+Thursday, January 12, 2023 - 11:00 EST
 
 ## October 2022
 
