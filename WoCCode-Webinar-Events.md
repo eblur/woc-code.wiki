@@ -2,17 +2,35 @@ This page hosts the schedule for the WoCCode webinars
 
 # WoCCode 3.0 (2023)
 
+## March 2023
+
+### Guest Speaker: Priya Donti
+
+Date and time TBD
+
+## February 2023
+
+### WoCCode Webinar: Make a Tiny Game
+
+Thursday, February 9 – 11:00 EST (16:00 UTC)
+
+**Presenter:** Ruofei Li
+
+Open to WoCCode participants only
+
 ## January 2022
+
+### Guest Speaker: [Himadri Chhaya-Shailesh](https://drive.google.com/file/d/1Jq6QWI-49V8i10t37kioSfmEz7hCXZ9i/view?usp=share_link)
 
 Friday, January 20, 2023 - 11:00 EST (Open to the public)
 
-**Guest Speaker:** [Himadri Chhaya-Shailesh](https://drive.google.com/file/d/1Jq6QWI-49V8i10t37kioSfmEz7hCXZ9i/view?usp=share_link)
-
 **Registration Required:** [Go to the event page](https://midas.umich.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3D163700551)
 
-## WoCCode Town Hall
+### WoCCode Town Hall
 
 Thursday, January 12, 2023 - 11:00 EST
+
+Open to WoCCode participants only
 
 ## October 2022
 
