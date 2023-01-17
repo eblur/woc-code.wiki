@@ -20,7 +20,7 @@ Open to WoCCode participants only
 
 ## January 2022
 
-### Guest Speaker: [Himadri Chhaya-Shailesh](https://drive.google.com/file/d/1Jq6QWI-49V8i10t37kioSfmEz7hCXZ9i/view?usp=share_link)
+### Guest Speaker: [Himadri Chhaya-Shailesh](https://drive.google.com/file/d/1jNRvINOx_oRAHBFj16kPaoJzUWjEPK-c/view?usp=share_link)
 
 Friday, January 20, 2023 - 11:00 EST (Open to the public)
 
