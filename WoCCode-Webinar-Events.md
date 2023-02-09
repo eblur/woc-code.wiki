@@ -2,11 +2,12 @@ This page hosts the schedule for the WoCCode webinars
 
 # WoCCode 3.0 (2023)
 
-## March 2023
+## Tuesday, March 21, 2023 - 11:00 EST (16:00 UTC)
 
-### Guest Speaker: Priya Donti
+**Guest Speaker:** Priya Donti (Co-founder and Executive Director of Climate Change AI)
 
-Date and time TBD
+**Registration Required:** [Go to the event page](https://midas.umich.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3D164935217)
+
 
 ## February 2023
 
@@ -18,6 +19,7 @@ Thursday, February 9 – 11:00 EST (16:00 UTC)
 
 Open to WoCCode participants only
 
+
 ## January 2022
 
 ### Guest Speaker: [Himadri Chhaya-Shailesh](https://drive.google.com/file/d/1jNRvINOx_oRAHBFj16kPaoJzUWjEPK-c/view?usp=share_link)
@@ -26,11 +28,13 @@ Friday, January 20, 2023 - 11:00 EST (Open to the public)
 
 **Registration Required:** [Go to the event page](https://midas.umich.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3D163700551)
 
+
 ### WoCCode Town Hall
 
 Thursday, January 12, 2023 - 11:00 EST
 
 Open to WoCCode participants only
+
 
 ## October 2022
 
