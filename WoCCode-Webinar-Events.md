@@ -2,7 +2,9 @@ This page hosts the schedule for the WoCCode webinars
 
 # WoCCode 3.0 (2023)
 
-## Tuesday, March 21, 2023 - 11:00 EST (16:00 UTC)
+## March 2023
+
+Tuesday, March 21, 2023 - 11:00 EST (16:00 UTC)
 
 **Guest Speaker:** Priya Donti (Co-founder and Executive Director of Climate Change AI)
 
