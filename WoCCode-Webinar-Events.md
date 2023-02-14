@@ -2,6 +2,16 @@ This page hosts the schedule for the WoCCode webinars
 
 # WoCCode 3.0 (2023)
 
+## April 2023
+
+### WoCCode Hack Webinar: Make a Tiny Game
+
+April 13, 2023 – 11:00 EST (16:00 UTC)
+
+**Presenter:** Ruofei Li
+
+Open to WoCCode participants only
+
 ## March 2023
 
 Tuesday, March 21, 2023 - 11:00 EST (16:00 UTC)
@@ -15,7 +25,7 @@ Tuesday, March 21, 2023 - 11:00 EST (16:00 UTC)
 
 ### WoCCode Webinar: Make a Tiny Game
 
-Thursday, February 9 – 11:00 EST (16:00 UTC)
+RESCHEDULED for April
 
 **Presenter:** Ruofei Li
 
