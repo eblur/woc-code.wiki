@@ -12,6 +12,8 @@ April 13, 2023 – 11:00 EST (15:00 UTC)
 
 Open to WoCCode participants only
 
+[Click her for flier](https://drive.google.com/file/d/1b5kG0k1NatS9MqdWYsVpvu9nh1RgYz6r/view?usp=share_link)
+
 ## March 2023
 
 Tuesday, March 21, 2023 - 11:00 EST (15:00 UTC)
